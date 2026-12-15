@@ -1,66 +1,73 @@
-# Vue Unicons Thinline
+# Vue Unicons Thin Line
 
-1100+ Pixel-perfect vector icons as Vue Components. These icons are designed by [Iconscout](https://iconscout.com).
+<a href="https://www.npmjs.com/package/@iconscout/vue-unicons-thinline"><img src="https://img.shields.io/npm/v/@iconscout/vue-unicons-thinline?style=flat-square&color=1a66f0" alt="npm version"></a>
+<a href="https://www.npmjs.com/package/@iconscout/vue-unicons-thinline"><img src="https://img.shields.io/npm/dm/@iconscout/vue-unicons-thinline?style=flat-square" alt="npm downloads per month"></a>
 
-## Getting Started
+210+ [Unicons](https://iconscout.com/unicons/thin-line-icons) Thin Line icons as Vue 2 components, designed by [IconScout](https://iconscout.com/unicons). Each icon is a separate file, so you can import only the ones you use.
 
-You can easily install [vue-unicons-thinline](https://iconscout.com/unicons) using npm.
+> This package is for **Vue 2** (2.6 or later). On Vue 3, use `UniIcon` from [`@iconscout/unicons/vue`](https://github.com/Iconscout/unicons#vue), which covers every Unicons style.
+
+Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/thin-line-icons).
+
+## Install
 
 ```bash
-npm install --save @iconscout/vue-unicons-thinline
-```
-
-Or using `yarn`
-
-```bash
+npm install @iconscout/vue-unicons-thinline
+# or
 yarn add @iconscout/vue-unicons-thinline
+# or
+pnpm add @iconscout/vue-unicons-thinline
 ```
 
 ## Usage
 
-### Use individual icons
-
-```html
+```vue
 <template>
-  <div>
-    <uit-star size="180px" class="logo" />
-  </div>
+  <uit-star size="32px" class="icon" />
 </template>
 
 <script>
-  import { UitStar } from "@iconscout/vue-unicons-thinline";
+import { UitStar } from '@iconscout/vue-unicons-thinline'
 
-  export default {
-    components: {
-      UitStar,
-    },
-  };
+export default {
+  components: { UitStar }
+}
 </script>
 ```
 
-## PRO Icons
+To import a single file instead, use `import UitStar from '@iconscout/vue-unicons-thinline/icons/uit-star.vue'`.
 
-If you've subscribed to Unicons PRO, you can [request](mailto:support@iconscout.com?subject=Unicons) your own NPM Token to get an access to all the PRO icons as NPM Package.
+### Props
 
-### More ways
+| Prop | Default | |
+|---|---|---|
+| `size` | `'1em'` | Width and height, as a CSS length |
 
-- [React-native-unicons](https://github.com/Iconscout/react-native-unicons)
-- [Vue-unicons](https://github.com/antonreshetov/vue-unicons) by [Anton Reshetov](https://github.com/antonreshetov)
-- [Vector SVGs](https://iconscout.com/unicons)
-- [Icon Font](https://github.com/Iconscout/unicons)
+The icon fills with `currentColor`, so set its colour with CSS `color` on the icon or a parent. Other attributes, such as `class` or `aria-label`, are passed to the `<svg>`. Each icon imports a small CSS file, so your bundler needs to handle CSS imports (Vue CLI and Vite do).
 
-## Contributing
+## PRO icons
 
-We will be happy to have community support for Unicons. Feel free to fork and create pull requests. We have given a small roadmap above so that you can help us build these features.
+If you subscribe to Unicons PRO, [email us](mailto:support@iconscout.com?subject=Unicons%20PRO%20npm%20token) for an npm token that gives you every PRO icon as a package.
 
-### Icon Requests
+## Other Unicons packages
 
-We've created a thread at [Iconscout Community](https://discuss.iconscout.com/new-topic?title=Icon%20Request:%20%3Cicon%3E&body=Hey%20there,%20%3Cicon%3E%20will%20be%20great%20fit%20for%20Unicons.%20I%20would%20love%20to%20use%20it!&category=Unicons&tags=requests) where you can request for new icons. And we'll be happy to design them in upcoming weeks.
+| Package | For |
+|---|---|
+| [`@iconscout/unicons`](https://github.com/Iconscout/unicons) | Every style: web font, SVG modules, React and Vue 3 `UniIcon`, TypeScript types |
+| [`@iconscout/react-unicons`](https://github.com/Iconscout/react-unicons) | React, Line |
+| [`@iconscout/react-unicons-solid`](https://github.com/Iconscout/react-unicons-solid) | React, Solid |
+| [`@iconscout/react-unicons-thinline`](https://github.com/Iconscout/react-unicons-thinline) | React, Thin Line |
+| [`@iconscout/react-unicons-monochrome`](https://github.com/Iconscout/react-unicons-monochrome) | React, Monochrome |
+| [`@iconscout/vue-unicons`](https://github.com/Iconscout/vue-unicons) | Vue 2, Line |
+| [`@iconscout/vue-unicons-solid`](https://github.com/Iconscout/vue-unicons-solid) | Vue 2, Solid |
+| [`@iconscout/react-native-unicons`](https://github.com/Iconscout/react-native-unicons) | React Native, Line |
+
+There is also the [Unicons Figma plugin](https://www.figma.com/community/plugin/1334018023334266887), and the [IconScout MCP server](https://iconscout.com/mcp) for AI assistants.
+
+## Request an icon
+
+Missing an icon? [Open an issue in the Unicons repo](https://github.com/Iconscout/unicons/issues/new?title=Icon%20request%3A%20) with its name and what it should show.
 
 ## License
 
-Unicons are Open Source icons and licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt). You're free to use these icons in your personal and commercial project. We would love to see the attribution in your app's **about** screen, but it's not mandatory.
-
-```html
-Vue Unicons by <a href="https://iconscout.com/">Iconscout</a>
-```
+This package is released under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Attribution is appreciated but not required.
